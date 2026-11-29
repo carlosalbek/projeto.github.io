@@ -8,7 +8,7 @@ function Topbar({ menuAberto, onToggleMenu }) {
       </button>
       <Link to="/" className="sesi-brand">
         <span className="sesi-brand-logo" aria-hidden="true">P</span>
-        Portfólio Digital do Estudante
+        Portfólio - Carlos Alberto
       </Link>
     </header>
   )

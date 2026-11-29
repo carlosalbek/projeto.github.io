@@ -32,3 +32,20 @@ export const AREAS = [
         icone: "✎",
     },
 ]
+
+export const BIMESTRES = [1,2,3,4]
+
+export const TOPICOS = [
+    {id: "quem sou eu", nome: "Quem eu sou",},
+    {id: "fundamentos-teoricos", nome: "Fundamentos teóricos"},
+    {id: "participacao-em-sala", nome: "Quem eu sou"},
+    {id: "projetos", nome: "Projetos",},
+    {id: "reflexao-critica", nome: "Reflexão Crítica",},
+    {id: "conexoes-interdisciplinares", nome: "Conexões interdisciplinares",},
+    {id: "aprendizados-para-a-vida", nome: "Aprendizadas para a vida",},
+    
+]
+
+export const getArea = (id) => AREAS.find((a) => a.id === id)
+export const getTopico = (id) => AREAS.find((t) => t.id === id)
+export const isBimestre = (b) => BIMESTRES.includes(Number(b))

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Outlet } from 'react-router-dom'
-import Topbar from './Topbar'
-import Sidebar from './Sidebar'
+import Topbar from './/TopBar'
+import Sidebar from './SideBar'
 import '../../styles/sesi.css'
 
 // Layout das rotas /sesi/* e /senai/*: topo + barra lateral (menu) + conteúdo.

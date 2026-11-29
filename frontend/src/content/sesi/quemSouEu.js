@@ -1,0 +1,1 @@
+export const quemSouEu = "Meu nome é Carlos Alberto Rodrigues Soares, estou no 3º ano do Ensino Médio e faço o itinerário de Informática. Para este ano, espero aprender coisas novas, melhorar meus conhecimentos e me dedicar aos estudos. Também quero aproveitar as oportunidades que aparecerem e ganhar mais experiência."

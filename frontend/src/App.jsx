@@ -1,22 +1,12 @@
-import { useState } from 'react'
-import {Route, Routes} from "react-router-dom"
 import './App.css'
 import { BrowserRouter } from 'react-router-dom'
-import Home from './components/Home'
-
+import AppRoutes from './routes'
 
 function App() {
-
   return (
-       
-      <BrowserRouter>
-
-        <Routes>
-          <Route path='/'
-           element={<Home/>}></Route>
-
-        </Routes>
-      </BrowserRouter>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
   )
 }
 

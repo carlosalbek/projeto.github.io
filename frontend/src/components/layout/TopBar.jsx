@@ -6,7 +6,10 @@ function Topbar({ menuAberto, onToggleMenu }) {
       <button type="button" className="sesi-menu-btn" aria-label="Abrir menu" aria-expanded={menuAberto} onClick={onToggleMenu}>
         ☰
       </button>
-      <Link to="/" className="sesi-brand">Portfólio Digital do Estudante</Link>
+      <Link to="/" className="sesi-brand">
+        <span className="sesi-brand-logo" aria-hidden="true">P</span>
+        Portfólio Digital do Estudante
+      </Link>
     </header>
   )
 }

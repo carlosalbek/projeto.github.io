@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+
+.home-container {
+  padding: 72px 8% 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 420px at 10% -10%, var(--brand-glow), transparent 70%),
+    var(--bg-dark);
+}
+.top-inicio {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--brand-light);
+  padding: 6px 14px;
+  background: var(--brand-glow);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  margin-bottom: 24px;
+  letter-spacing: 0.12em;
+}
+.home-container .titulo {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.home-container .descricao {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  max-width: 62ch;
+  margin-bottom: 44px;
+}
+.cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;
+}
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: var(--bg-glass);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 30px;
+  transition: var(--transition);
+}
+.portfolio-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-hover);
+  box-shadow: 0 12px 40px rgba(16, 185, 129, 0.1);
+}
+.portfolio-card h3 {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+.portfolio-card p {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin-bottom: 22px;
+}
+.card-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+.icon-sesi { background: var(--brand-glow); border: 1px solid var(--border-color); }
+.icon-senai { background: rgba(34, 211, 238, 0.12); border: 1px solid rgba(34, 211, 238, 0.3); }
+.card-senai:hover { border-color: rgba(34, 211, 238, 0.5); box-shadow: 0 12px 40px rgba(34, 211, 238, 0.08); }
+.card-link { margin-top: auto; font-weight: 700; font-size: 0.95rem; }
+.card-link-sesi { color: var(--brand-light); }
+.card-link-senai { color: #22d3ee; }
+
+@media (max-width: 760px) {
+  .home-container { padding: 40px 20px 48px; }
+  .cards-wrapper { grid-template-columns: 1fr; }
+}

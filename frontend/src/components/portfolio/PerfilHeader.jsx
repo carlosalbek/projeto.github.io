@@ -14,7 +14,7 @@ function PerfilHeader({ cor }) {
       <div>
         <h2>{nome}</h2>
         <p className="pf-perfil-meta">{[curso, escola, cidade].filter(Boolean).join(' · ')}</p>
-        <p className="pf-perfil-bio">{bio}</p>
+        {bio && <p className="pf-perfil-bio">{bio}</p>}
         {links.length > 0 && (
           <p className="pf-perfil-links">
             {links.map((l) => <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}

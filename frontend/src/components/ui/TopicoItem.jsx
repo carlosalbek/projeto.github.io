@@ -8,7 +8,7 @@ function TopicoItem({ to, cor, topico, numero, preenchido }) {
         <strong>{topico.nome}</strong>
         <small>{topico.dica}</small>
       </span>
-      {!preenchido && <span className="pf-soon">Em breve</span>}
+      {!preenchido && <span className="pf-soon">hELLO WORLD</span>}
       <span className="sesi-topic-go">›</span>
     </Link>
   )
